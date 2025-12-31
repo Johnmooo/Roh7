@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MY LOVE</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #ff758c, #ff7eb3);
+}
+
+/* ================= CARD ================= */
+.card {
+    background: #fff;
+    width: 550px;
+    padding: 150px 50px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    margin: 60px auto 0;
+}
+
+.lock {
+    font-size: 70px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-family: 'Pacifico', cursive;
+    color: #ff4f7a;
+    font-size: 28px;
+    margin: 10px 0 20px;
+}
+
+input {
+    width: 70%;
+    padding: 14px;
+    border-radius: 15px;
+    border: 2px solid #ff7fa2;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+}
+
+button {
+    margin-top: 20px;
+    width: 50%;
+    padding: 14px;
+    background: #ff4f7a;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 18px;
+    cursor: pointer;
+    font-family: 'Pacifico', cursive;
+}
+
+.msg {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* ================= SECTIONS ================= */
+.main-body {
+    display: none; /* مخفي في البداية */
+    padding-top: 40px;
+}
+
+.sec1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.sec1 .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 600px;
+}
+
+.photo-right {
+    display: flex;
+    justify-content: center;
+    background: white;
+    padding: 18px;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    margin-bottom: 20px;
+}
+
+.photo-right img, .photo-right video {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 18px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.left {
+    text-align: center;
+}
+
+.sec1-info h2 {
+    margin: 10px 0;
+    color: #fff;
+}
+
+.Read {
+    padding: 10px 25px;
+    border-radius: 20px;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+    .card {
+        width: 90%;
+        padding: 80px 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    input {
+        width: 90%;
+        font-size: 15px;
+    }
+
+    button {
+        width: 70%;
+        font-size: 16px;
+    }
+
+    .photo-right img, .photo-right video {
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 20px;
+    }
+} 
+</style>
+</head>
+<body>
+
+<!-- ======= CARD (Login) ======= -->
+<div class="card" id="login-card">
+    <div class="lock">🔒</div>
+    <h2>Enter Password <br>your birthday 💖</h2>
+
+    <input type="password" id="password" placeholder="Password">
+    <br>
+    <button onclick="checkPassword()">دخول 💕</button>
+    <div class="msg" id="message"></div>
+</div>
+
+<!-- ======= MAIN CONTENT ======= -->
+<div class="main-body" id="main-body">
+
+    <!-- مثال على عدة Sections -->
+    <div class="sec1">
+        <div class="container">
+            <div class="left">
+                <div class="sec1-info">
+                      <h2>كل سنه وانتي طيبه ي احلي حاجه حصلتلي في 
+                        2025 وبجد عديتي عليا ايام كتير اوي كانت صعبه معرفش كنت هعدي الفتره دي ازاي 
+                        وانتي مش موجوده معايا وبجد بجد انتي اجمل بنت عرفتها وانا
+                         كان عندي حق احبك اوي ربنا يخليكي ليه وميحرمنيش منك ابدا 
+                         ويرب تكون سنه سعيده عليك وافضل لازق فيكي طول العمر 😂😂
+                        </h2>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/1.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2> اول مره نتعرف</h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/2.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>😂😂 كنتي فكراني متحرش سبت المكان كله ولزقت جمبك </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <video src="./img/1v.mp4" autoplay muted loop></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2> 😂😂 ضحكت يعني قلبها مال </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/3.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2> 😍اول خروجهعلي الكورنيش </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/4.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>😂😂 سبيدر روقه </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/5.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/6.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/7.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                   <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/8.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                   <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/9.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/10.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                   <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/11.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/12.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                  <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <img src="./img/13.jpg" alt="photo">
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                  <h2>Roh7💖 </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+     
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+                <video src="./img/3v.mp4" controls></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>😂😂 انا وخيبتي </h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+               <!-- <video src="./img/2v.mp4" autoplay muted loop></video> -->
+               <video src="./img/2v.mp4" controls></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>💖اول فيديو تعملي لينا 💖</h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+   
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+               <!-- <video src="./img/2v.mp4" autoplay muted loop></video> -->
+               <video src="./img/4v.mp4" controls></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>💖😢 المره اللي قبل الاخيره من بني سويف 😢 💖</h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+               <!-- <video src="./img/2v.mp4" autoplay muted loop></video> -->
+               <video src="./img/5v.mp4" controls></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>💖اول مره احس اني حبيت حد من قلبي 💖</h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+               <!-- <video src="./img/2v.mp4" autoplay muted loop></video> -->
+               <video src="./img/6v.mp4" controls></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>😂😂هنا كنتي خايفه حد يشرب معاكي من العصير 😂😂</h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+               <!-- <video src="./img/2v.mp4" autoplay muted loop></video> -->
+               <video src="./img/7v.mp4" controls></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2> 😢😢توثيق اخر مره في بني سويف  😢😢</h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+               <!-- <video src="./img/2v.mp4" autoplay muted loop></video> -->
+               <video src="./img/8v.mp4" controls></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>💖كنتي بتثبتي انك مش نكاديه  💖</h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+
+
+    <div class="sec1">
+        <div class="container">
+            <div class="photo-right">
+               <!-- <video src="./img/2v.mp4" autoplay muted loop></video> -->
+               <video src="./img/9v.mp4" controls></video>
+
+            </div>
+            <div class="left">
+                <div class="sec1-info">
+                    <h2>💖😘ودي هديه التخرج ل اجمل بنوته 💖</h2>
+                    
+                    <!-- <a href="#"> <button class="Read"> Read More</button></a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+
+
+    <!-- ضيف باقي الصور والفيديوهات بنفس الطريقة -->
+
+</div>
+
+<script>
+function checkPassword() {
+    const correctPassword = "172272"; // 🔑 غير الباسورد
+    const inputPassword = document.getElementById("password").value;
+    const message = document.getElementById("message");
+
+    if (inputPassword === correctPassword) {
+        document.getElementById("login-card").style.display = "none";
+        document.getElementById("main-body").style.display = "block";
+    } else {
+        message.style.color = "red";
+        message.textContent = "✖ You're not (ROKA)✖";
+    }
+}
+</script>
+
+</body>
+</html>
